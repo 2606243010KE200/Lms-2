@@ -1,0 +1,143 @@
+.wrapper{
+   padding-bottom: 2000px;
+   
+     background-image: url(lake-night_548832-19439.jpg);
+     background-repeat: no-repeat;
+     
+    
+     
+}
+.nav-list-1{
+    color:green;
+    display: inline-block;
+       margin: 100px auto 0 auto;
+    margin-left: 100px;
+} 
+.nav-list-1:hover{
+    color:blue;
+}
+.nav-list-2{
+color:black;
+display: inline-block;
+}
+.navigation{
+    display: inline-block;
+}
+.nav-item{
+    margin-right: 150px;
+display: inline-block;
+
+}
+.nav-list{
+    color:black;
+    font-size: 24px;
+}
+.nav-list:hover{
+    color:blue
+}
+.nav-list-2:hover{
+    color:blue
+}
+.nav-list-3{
+color:black;
+display: inline-block;
+}
+.nav-list-3:hover{
+    color: blue;
+}
+.container{
+    display: block;
+    padding-bottom: 2000px;
+    background-repeat: no-repeat;
+}
+h3{
+    margin-top:-55px;
+    color:black;
+}
+h3:hover{
+    color:blue;
+}
+.menu-list-1{
+    color :rgba(70, 163, 88, 1);
+    margin-top: -30px;
+}
+.menu-list-1:hover{
+    color:blue;
+   
+}
+.menu-list{
+    color:black;
+     margin-bottom: 20px;
+     text-decoration: none;
+     display: block;
+     margin-top: 20px;
+}
+.menu-list:hover{
+    color:blue;
+}
+.main-img{
+    color:rgba(70, 163, 88, 1),rgba(70, 163, 88, 0);
+    margin-left: 106;
+    margin-top: 60px;
+   margin-top: -100px;
+}
+h1{
+    color:black;
+    margin-top: 600px;
+   
+}
+.text-super{
+    color:black
+}
+
+
+
+.defaut-Join{
+    margin-left: 620px;
+    background-color: rgba(0, 180, 61, 1);
+    font-size: 30px;
+    font-weight: 191px; 
+    padding: 15px 30px;
+    border-radius: 10px;
+    padding:  10px 60px
+}
+.defaut-Join:hover{
+    background-color: rgb(78, 88, 80);
+    cursor: pointer;
+}
+body{
+color:black;
+    font-size: 24px;
+    
+}
+.wrapper-navigation{
+    color:black;
+    font-size: 24px;
+    display: block;
+}
+
+.nav-text{
+    color:black;
+    font-size: 24px;
+    display: block;
+    margin-bottom: 10px;
+}
+.nav-text:hover{
+    color: blue;
+
+}
+.box{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: start;
+     background-repeat: no-repeat;
+padding-left: 500px;
+    margin-top:-5200px;
+     column-gap:41px;
+     row-gap: 50px;
+     color:black;
+     
+}
+.text-element-1{
+    color:rgba(70, 163, 88, 1);
+}
